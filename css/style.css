@@ -1,0 +1,44 @@
+body {
+  background: #f3f5fb;
+  min-height: 100vh;
+}
+
+.app-header {
+  background: linear-gradient(135deg, #1e3a8a, #4f46e5);
+}
+
+.card {
+  border-radius: 1rem;
+}
+
+.form-control {
+  border-radius: .6rem;
+}
+
+.btn {
+  border-radius: .6rem;
+  font-weight: 600;
+  padding-block: .6rem;
+}
+
+.student-item {
+  overflow-wrap: anywhere;
+}
+
+#studentsBox {
+  max-height: 340px;
+  overflow-y: auto;
+}
+
+[data-bs-theme="dark"] body { background: #0f1220; }
+.app-header { padding: 2rem 0 3rem; }
+main { margin-top: -1.5rem; }
+.card { transition: box-shadow .2s; }
+.card:hover { box-shadow: 0 .75rem 1.5rem rgba(30, 58, 138, .12) !important; }
+.stat { border: 0; border-top: 4px solid; box-shadow: 0 .25rem 1rem rgba(0, 0, 0, .08); height: 100%; }
+.s1 { border-color: #4f46e5; }
+.s2 { border-color: #0d9488; }
+.s3 { border-color: #f59e0b; }
+.stat-label { display: block; font-size: .85rem; opacity: .7; }
+.stat-value { font-size: 1.6rem; }
+#studentsBox { max-height: 420px; }
